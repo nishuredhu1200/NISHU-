@@ -58,3 +58,67 @@ footer { background:#a8d8ff; padding:12px 20px; text-align:center; margin-top:20
   nav { display:flex; gap:8px; overflow-x:auto; }
   table th, table td { font-size:14px; padding:8px; }
 }
+/* ----- Default Styling ----- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* ----- Header Section ----- */
+header {
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* ----- Background Images per Page ----- */
+body.home {
+    background: url('home.jpg') no-repeat center center/cover;
+}
+
+body.notes {
+    background: url('notes.jpg') no-repeat center center/cover;
+}
+
+body.todo {
+    background: url('todo.jpg') no-repeat center center/cover;
+}
+
+body.links {
+    background: url('links.jpg') no-repeat center center/cover;
+}
+
+body.timetable {
+    background: url('timetable.jpg') no-repeat center center/cover;
+}
+
+/* ----- Content Area ----- */
+.content {
+    margin-top: 150px;
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    padding: 40px;
+    border-radius: 10px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
